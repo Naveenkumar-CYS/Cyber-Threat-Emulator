@@ -1,0 +1,175 @@
+[2025-10-15T23:10:47.044251900] [Recon] Starting scan on 127.0.0.1
+[2025-10-15T23:10:47.079204900] [Recon] Completed scanning on 127.0.0.1
+[2025-10-15T23:10:47.108721] [Recon] Port open: 135
+[2025-10-15T23:10:47.120729700] [Recon] Port open: 445
+[2025-10-15T23:10:52.113447700] [BruteForce] Simulating brute-force attack on 127.0.0.1
+[2025-10-15T23:10:52.130963700] [BruteForce] Tried password: 1234
+[2025-10-15T23:10:52.247408200] [BruteForce] Tried password: admin
+[2025-10-15T23:10:52.372156300] [BruteForce] Tried password: password
+[2025-10-15T23:10:52.496613200] [BruteForce] Tried password: letmein
+[2025-10-15T23:10:52.624146800] [BruteForce] Brute-force simulation complete.
+[2025-10-15T23:11:03.321179100] [DoS] Simulating DoS attack on 127.0.0.1:80
+[2025-10-15T23:11:03.337156] [DoS] DoS simulation complete.
+[2025-10-15T23:20:34.190982300] [Honeypot] Starting honeypot on port 2222
+[2025-10-15T23:21:02.364353200] [WebVuln] Checking basic web vulnerabilities for http://localhost
+[2025-10-15T23:21:02.371353400] [WebVuln] Checked: SQL Injection
+[2025-10-15T23:21:02.375353300] [WebVuln] Checked: XSS
+[2025-10-15T23:21:02.380353100] [WebVuln] Checked: CSRF
+[2025-10-15T23:21:02.383353300] [WebVuln] Web vulnerability simulation complete.
+[2025-10-15T23:22:51.818437400] [Malware] Simulating malware deployment on 127.0.0.1
+[2025-10-15T23:22:51.832748400] [Malware] Dropping payload...
+[2025-10-15T23:22:52.051848800] [Malware] Modifying registry...
+[2025-10-15T23:22:52.270186400] [Malware] Encrypting files...
+[2025-10-15T23:22:52.484750900] [Malware] Malware simulation complete.
+[2025-10-15T23:26:18.704572700] [Recon] Starting scan on 127.0.0.1
+[2025-10-15T23:26:18.727798800] [Recon] Completed scanning on 127.0.0.1
+[2025-10-15T23:26:18.738806800] [Recon] Port open: 135
+[2025-10-15T23:26:18.772326100] [Recon] Port open: 445
+[2025-10-15T23:26:25.532800900] [Honeypot] Starting honeypot on port 135
+[2025-10-15T23:26:59.367852200] [Recon] Starting scan on 37.247.18.62
+[2025-10-15T23:26:59.430584] [Recon] Completed scanning on 37.247.18.62
+[2025-10-15T23:42:50.714357100] [Honeypot] Starting honeypot on port 2222
+[2025-10-15T23:42:55.389925100] [BruteForce] Simulating brute-force attack on 127.0.0.1
+[2025-10-15T23:42:55.411925400] [BruteForce] Tried password: 1234
+[2025-10-15T23:42:55.541945300] [BruteForce] Tried password: admin
+[2025-10-15T23:42:55.665752] [BruteForce] Tried password: password
+[2025-10-15T23:42:55.790098200] [BruteForce] Tried password: letmein
+[2025-10-15T23:42:55.914877100] [BruteForce] Brute-force simulation complete.
+[2025-10-15T23:43:04.382986400] [Recon] Starting scan on 127.0.0.1
+[2025-10-15T23:43:04.440008100] [Recon] Completed scanning on 127.0.0.1
+[2025-10-15T23:43:04.476549200] [Recon] Port open: 135
+[2025-10-15T23:43:04.492543800] [Recon] Port open: 445
+[2025-10-15T23:43:11.054583600] [DoS] Simulating DoS attack on 127.0.0.1:30
+[2025-10-15T23:43:11.061585700] [DoS] DoS simulation complete.
+[2025-10-15T23:54:55.964143200] [WebVuln] Checking basic web vulnerabilities for http://localhost
+[2025-10-15T23:54:55.986143500] [WebVuln] Checked: SQL Injection
+[2025-10-15T23:54:55.995145500] [WebVuln] Checked: XSS
+[2025-10-15T23:54:56.002143100] [WebVuln] Checked: CSRF
+[2025-10-15T23:54:56.009141400] [WebVuln] Web vulnerability simulation complete.
+[2025-10-15T23:55:05.250005700] [Keylogger] Starting keylogger simulation
+[2025-10-15T23:55:05.269607100] [Keylogger] Key pressed: a
+[2025-10-15T23:55:05.432004500] [Keylogger] Key pressed: b
+[2025-10-15T23:55:05.602624100] [Keylogger] Key pressed: Enter
+[2025-10-15T23:55:05.771502300] [Keylogger] Key pressed: c
+[2025-10-15T23:55:05.944159] [Keylogger] Key pressed: Shift
+[2025-10-15T23:55:06.115367900] [Keylogger] Key pressed: d
+[2025-10-15T23:55:06.289050500] [Keylogger] Keylogger simulation complete
+[2025-10-15T23:55:28.693961200] [WiFiSniff] Simulating Wi-Fi sniffing
+[2025-10-15T23:55:28.708491] [WiFiSniff] Captured: Packet 1: 192.168.0.2 -> 192.168.0.1
+[2025-10-15T23:55:28.925970200] [WiFiSniff] Captured: Packet 2: 192.168.0.3 -> 192.168.0.1
+[2025-10-15T23:55:29.144439200] [WiFiSniff] Simulation complete
+[2025-10-16T00:07:31.397043400] [Recon] Starting scan on 127.0.0.1
+[2025-10-16T00:07:31.443089300] [Recon] Completed scanning on 127.0.0.1
+[2025-10-16T00:07:31.451088200] [Recon] Port open: 135
+[2025-10-16T00:07:31.470481300] [Recon] Port open: 445
+[2025-10-16T00:12:41.827497700] [Ransomware] Simulating ransomware attack
+[2025-10-16T00:12:41.831982200] [Ransomware] Encrypted: document.docx
+[2025-10-16T00:12:42.042556900] [Ransomware] Encrypted: photo.jpg
+[2025-10-16T00:12:42.259129400] [Ransomware] Encrypted: data.xlsx
+[2025-10-16T00:12:42.465893700] [Ransomware] Ransomware simulation complete
+[2025-10-16T00:23:10.226049600] [WiFiSniff] Simulating Wi-Fi sniffing
+[2025-10-16T00:23:10.273055500] [WiFiSniff] Captured: Packet 1: 192.168.0.2 -> 192.168.0.1
+[2025-10-16T00:23:10.514464600] [WiFiSniff] Captured: Packet 2: 192.168.0.3 -> 192.168.0.1
+[2025-10-16T00:23:10.759371400] [WiFiSniff] Simulation complete
+[2025-10-16T00:29:33.505261800] [Recon] Starting scan on 127.0.0.1
+[2025-10-16T00:29:33.569855] [Recon] Completed scanning on 127.0.0.1
+[2025-10-16T00:29:33.572855100] [Recon] Port open: 135
+[2025-10-16T00:29:33.582855900] [Recon] Port open: 445
+[2025-10-16T00:29:47.793688500] [Keylogger] Starting keylogger simulation
+[2025-10-16T00:29:47.846542300] [Keylogger] Key pressed: a
+[2025-10-16T00:29:48.051749400] [Keylogger] Key pressed: b
+[2025-10-16T00:29:48.237072100] [Keylogger] Key pressed: Enter
+[2025-10-16T00:29:48.441027400] [Keylogger] Key pressed: c
+[2025-10-16T00:29:48.630687] [Keylogger] Key pressed: Shift
+[2025-10-16T00:29:48.817854100] [Keylogger] Key pressed: d
+[2025-10-16T00:29:49.002652400] [Keylogger] Simulation complete
+[2025-10-16T00:34:03.485215500] [Recon] Starting scan on 127.0.0.1
+[2025-10-16T00:34:03.572392] [Recon] Completed scanning on 127.0.0.1
+[2025-10-16T00:34:03.584388] [Recon] Port open: 135
+[2025-10-16T00:34:03.610385] [Recon] Port open: 445
+[2025-10-16T00:34:13.312229500] [Malware] Simulating malware deployment on 127.0.0.1
+[2025-10-16T00:34:13.363062700] [Malware] Dropping payload...
+[2025-10-16T00:34:13.605543200] [Malware] Modifying registry...
+[2025-10-16T00:34:13.851190400] [Malware] Encrypting files...
+[2025-10-16T00:34:14.095374200] [Malware] Malware simulation complete.
+[2025-10-16T00:34:17.082782500] [Keylogger] Starting keylogger simulation
+[2025-10-16T00:34:17.114730] [Keylogger] Key pressed: a
+[2025-10-16T00:34:17.281052800] [Keylogger] Key pressed: b
+[2025-10-16T00:34:17.467360200] [Keylogger] Key pressed: Enter
+[2025-10-16T00:34:17.653238600] [Keylogger] Key pressed: c
+[2025-10-16T00:34:17.839608400] [Keylogger] Key pressed: Shift
+[2025-10-16T00:34:18.024505900] [Keylogger] Key pressed: d
+[2025-10-16T00:34:18.212613] [Keylogger] Simulation complete
+[2025-10-16T00:34:21.028283700] [Ransomware] Simulating ransomware attack
+[2025-10-16T00:34:21.070806900] [Ransomware] Encrypted: document.docx
+[2025-10-16T00:34:21.289190300] [Ransomware] Encrypted: photo.jpg
+[2025-10-16T00:34:21.535524700] [Ransomware] Encrypted: data.xlsx
+[2025-10-16T00:34:21.766503700] [Ransomware] Simulation complete
+[2025-10-16T00:41:42.860342] [Honeypot] Starting honeypot on port 2222
+[2025-10-16T00:41:47.656374400] [SocialEng] Simulating social engineering attack...
+[2025-10-16T00:41:47.704080200] [SocialEng] Attempted: Fake IT support call
+[2025-10-16T00:41:48.039529700] [SocialEng] Attempted: Impersonation email
+[2025-10-16T00:41:48.396617] [SocialEng] Attempted: USB drop trick
+[2025-10-16T00:41:53.017865] [Keylogger] Simulating keylogger...
+[2025-10-16T00:41:53.048875600] [Keylogger] Key pressed: a
+[2025-10-16T00:41:53.230723300] [Keylogger] Key pressed: b
+[2025-10-16T00:41:53.433696200] [Keylogger] Key pressed: Enter
+[2025-10-16T00:41:53.623203100] [Keylogger] Key pressed: c
+[2025-10-16T00:41:53.822066700] [Keylogger] Key pressed: Shift
+[2025-10-16T00:41:54.022878500] [Keylogger] Key pressed: d
+[2025-10-16T00:47:39.106258] [Keylogger] Simulating keylogger...
+[2025-10-16T00:47:39.140261800] [Keylogger] Key pressed: a
+[2025-10-16T00:47:39.316545300] [Keylogger] Key pressed: b
+[2025-10-16T00:47:39.517891600] [Keylogger] Key pressed: Enter
+[2025-10-16T00:47:39.733475500] [Keylogger] Key pressed: c
+[2025-10-16T00:47:39.935320800] [Keylogger] Key pressed: Shift
+[2025-10-16T00:47:40.135509900] [Keylogger] Key pressed: d
+[2025-10-16T00:47:42.896344700] [SocialEng] Simulating social engineering attack...
+[2025-10-16T00:47:42.932514100] [SocialEng] Attempted: Fake IT support call
+[2025-10-16T00:47:43.285329900] [SocialEng] Attempted: Impersonation email
+[2025-10-16T00:47:43.644254800] [SocialEng] Attempted: USB drop trick
+[2025-10-16T00:47:48.291689] [Recon] Starting scan on 127.0.0.1
+[2025-10-16T00:47:48.339651700] [Recon] Completed scanning on 127.0.0.1
+[2025-10-16T00:47:48.350648600] [Recon] Port open: 135
+[2025-10-16T00:47:48.378641600] [Recon] Port open: 445
+[2025-10-16T00:47:52.977778100] [BruteForce] Simulating brute-force attack on 127.0.0.1
+[2025-10-16T00:47:53.014667] [BruteForce] Tried password: 1234
+[2025-10-16T00:47:53.144799700] [BruteForce] Tried password: admin
+[2025-10-16T00:47:53.287507100] [BruteForce] Tried password: password
+[2025-10-16T00:47:53.428899500] [BruteForce] Tried password: letmein
+[2025-10-16T00:47:53.554669300] [BruteForce] Simulation complete.
+[2025-10-16T00:47:57.126411100] [DoS] Simulating DoS attack on 127.0.0.1:80
+[2025-10-16T00:47:57.145101] [DoS] Simulation complete.
+[2025-10-16T00:48:00.742399500] [Honeypot] Starting honeypot on port 2222
+[2025-10-16T00:48:03.023440] [Honeypot] Starting honeypot on port 2222
+[2025-10-16T00:48:07.016180900] [Phishing] Simulating phishing email to user@example.com
+[2025-10-16T00:48:07.051647300] [Phishing] Simulation complete.
+[2025-10-16T00:48:09.966491200] [Malware] Simulating malware on 127.0.0.1
+[2025-10-16T00:48:09.992500100] [Malware] Dropping payload...
+[2025-10-16T00:48:10.230511900] [Malware] Modifying registry...
+[2025-10-16T00:48:10.465771600] [Malware] Encrypting files...
+[2025-10-16T00:48:10.699229600] [Malware] Simulation complete.
+[2025-10-16T00:48:13.385285300] [WebVuln] Checking web vulnerabilities for http://localhost
+[2025-10-16T00:48:13.414280300] [WebVuln] Checked: SQL Injection
+[2025-10-16T00:48:13.431282900] [WebVuln] Checked: XSS
+[2025-10-16T00:48:13.444289] [WebVuln] Checked: CSRF
+[2025-10-16T00:48:13.457833400] [WebVuln] Simulation complete.
+[2025-10-16T00:48:16.389626500] [Keylogger] Simulating keylogger...
+[2025-10-16T00:48:16.419125800] [Keylogger] Key pressed: a
+[2025-10-16T00:48:16.591109600] [Keylogger] Key pressed: b
+[2025-10-16T00:48:16.779412600] [Keylogger] Key pressed: Enter
+[2025-10-16T00:48:16.967475700] [Keylogger] Key pressed: c
+[2025-10-16T00:48:17.170715800] [Keylogger] Key pressed: Shift
+[2025-10-16T00:48:17.346519100] [Keylogger] Key pressed: d
+[2025-10-16T00:48:19.237556] [Ransomware] Simulating ransomware attack...
+[2025-10-16T00:48:19.266190500] [Ransomware] Encrypted: document.docx
+[2025-10-16T00:48:19.501988500] [Ransomware] Encrypted: photo.jpg
+[2025-10-16T00:48:19.737654300] [Ransomware] Encrypted: data.xlsx
+[2025-10-16T00:48:23.942506900] [VirusSpread] Simulating virus spread...
+[2025-10-16T00:48:23.966516400] [VirusSpread] Virus reached: PC-1
+[2025-10-16T00:48:24.235600200] [VirusSpread] Virus reached: PC-2
+[2025-10-16T00:48:24.529461100] [VirusSpread] Virus reached: PC-3
+[2025-10-16T00:48:24.808910600] [VirusSpread] Virus reached: PC-4
+[2025-10-16T00:48:27.142880200] [WiFiSniff] Simulating Wi-Fi sniffing...
+[2025-10-16T00:48:27.160905100] [WiFiSniff] Captured: Packet 1: 192.168.0.2 -> 192.168.0.1
+[2025-10-16T00:48:27.392963900] [WiFiSniff] Captured: Packet 2: 192.168.0.3 -> 192.168.0.1
